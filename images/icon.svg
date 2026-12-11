@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  
+  <circle cx="120" cy="120" r="92" fill="#F1E9DF" />
+
+  
+  <path fill-rule="evenodd" d="M 120,38
+           C 156,38 192,102 184,142
+           C 178,172 152,184 120,184
+           C 88,184 62,172 56,142
+           C 48,102 84,38 120,38 Z
+           M 120,102
+           A 18,18 0 1,0 120.01,102 Z" fill="#1F1A16" />
+
+  
+  <path fill-rule="evenodd" d="M 120,90
+           A 30,30 0 1,0 120.01,90 Z
+           M 120,102
+           A 18,18 0 1,1 119.99,102 Z" fill="#A8330F" />
+</svg>
